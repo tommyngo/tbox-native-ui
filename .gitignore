@@ -1,0 +1,15 @@
+private/
+local/
+build/
+*.apk
+*.dex
+*.class
+*.jar
+*.jks
+*.keystore
+*.pk8
+*.pem
+*.db
+*.log
+__pycache__/
+.DS_Store
