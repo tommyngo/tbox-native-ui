@@ -16,6 +16,20 @@ Independent Android customization research for Carlinkit TBox devices: root/reco
 
 The original resource overlays and their artwork are not distributed. The Java icon renderer is included; existing glyphs, package names and app identities do not grant trademark rights.
 
+## Screenshots
+
+Actual screenshots from the maintained test-device build, not mockups. The original resource theme is not distributed with this source preview.
+
+![Native 5×2 app grid and rounded Dock](docs/screenshots/app-grid.png)
+
+![Glass icons for media and additional apps](docs/screenshots/glass-icons.png)
+
+Dashboard screenshots are withheld because the saved Maps view exposes location details.
+
+## Google Maps driving view
+
+The native launcher patch requests Maps free-driving view on a fresh session, without starting a route. An already open Maps session is preserved rather than reset. This is native Maps behavior on the tested build, not a separate Google Assistant Driving Mode app. See [driving-view behavior and verification](docs/maps-driving.md).
+
 ## Start here
 
 1. [Supported devices and current evidence](docs/supported-devices.md)
@@ -50,6 +64,6 @@ These results describe the maintained device build; they do not establish that t
 
 ## License and attribution
 
-Original project contributions are under Apache-2.0. Android APIs, OEM class names and compile-time integration signatures are used to describe compatibility. OEM firmware, decompiled application bodies, APKs, resource overlays, third-party tool binaries and signing keys are excluded. Users must obtain their own authorized inputs and compatible signing material. Dependencies keep their own licenses.
+Original project contributions are under Apache-2.0. Android APIs, OEM class names and compile-time integration signatures are used to describe compatibility. OEM firmware, decompiled application bodies, APKs, resource overlay packages, third-party tool binaries and signing keys are excluded. Users must obtain their own authorized inputs and compatible signing material. Dependencies keep their own licenses.
 
 Not affiliated with Apple, Google or Carlinkit. This Android interface is not Apple's CarPlay implementation; AutoKit interoperability is a separate feature.
