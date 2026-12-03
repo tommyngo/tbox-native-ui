@@ -9,4 +9,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/check_public_tree.py
-      - run: python -m py_compile tools/inspect/device.py tools/check_public_tree.py
+      - run: python tools/build_icons.py --help
+      - run: python -m py_compile tools/inspect/device.py tools/check_public_tree.py tools/build_icons.py

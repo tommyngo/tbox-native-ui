@@ -24,11 +24,19 @@ Actual screenshots from the maintained test-device build, not mockups. The origi
 
 ![Glass icons for media and additional apps](docs/screenshots/glass-icons.png)
 
-Dashboard screenshots are withheld because the saved Maps view exposes location details.
+### Dashboard with native Maps driving view
+
+![Dashboard driving-view preview with map location redacted](docs/screenshots/dashboard-driving-redacted.png)
+
+Privacy-redacted, AI-edited reference derived from a real earlier Dashboard driving-view capture. The map geography and saved-place details are hidden. This is not an untouched, pixel-exact screenshot or the final glass-icon build; the two app-grid captures above show the later icon styling. The original capture stays private.
 
 ## Google Maps driving view
 
 The native launcher patch requests Maps free-driving view on a fresh session, without starting a route. An already open Maps session is preserved rather than reset. This is native Maps behavior on the tested build, not a separate Google Assistant Driving Mode app. See [driving-view behavior and verification](docs/maps-driving.md).
+
+## Run the project
+
+Start with the [step-by-step setup and build guide](docs/quickstart.md). It includes cloning, device inspection, private prerequisites, the guarded icon build, rollback and Vehicle-mode handoff. The full UI remains a source preview, not a ready-to-install app.
 
 ## Start here
 

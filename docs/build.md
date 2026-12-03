@@ -1,5 +1,7 @@
 # Source integration preview
 
+For executable commands and prerequisites, start with [How to run](quickstart.md). `tools/build_icons.py` has been tested against the private known base and reproduces the installed icon build byte-for-byte; full stock-to-UI build automation remains pending.
+
 The public tree contains original native additions and narrow method wrappers, not a complete OEM application. No ready-to-install APK is distributed.
 
 ## Icon patch
